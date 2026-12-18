@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="310 212 402 452" width="100" height="112" fill="none">
+  <!-- Top T -->
+  <path fill="#C92E3E" d="M384 222H638V274L595 298V267H533V334L511 346L489 334V267H427V298L384 274V222Z"/>
+  <!-- Merged M + H (seamless crossbar) -->
+  <path fill="#C92E3E" d="M320 261L511 372L617 311V422L658 398V287L702 261V506L658 530V448L617 472V592L574 617V386L511 422L364 337V530L320 506V261Z"/>
+  <!-- Left inner pillar -->
+  <path fill="#C92E3E" d="M404 385L448 411V578L404 554V385Z"/>
+  <!-- Center spine -->
+  <path fill="#C92E3E" d="M489 434L511 446L533 434V641L511 654L489 641V434Z"/>
+  <!-- Bottom off-white accent bars -->
+  <path fill="#EAE6DF" d="M320 528L466 613V629L320 545V528Z"/>
+  <path fill="#EAE6DF" d="M642 563L702 528V544L642 579V563Z"/>
+</svg>
