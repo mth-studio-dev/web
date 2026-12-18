@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MTH Studio — Android Software</title>
+  <meta name="description"
+    content="MTH Studio builds practical, offline-capable Android utilities: QStore, LocKMe, and GUser." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/mth-logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <img src="assets/icons/mth-logo.svg" alt="MTH Studio logo" class="brand-logo" width="38" height="38" />
+        <span>MTH Studio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#apps">Apps</a>
+        <a href="#qstore">QStore</a>
+        <a href="#lockme">LocKMe</a>
+        <a href="#guser">GUser</a>
+        <a href="#install">Install</a>
+      </nav>
+
+      <a class="btn btn-outline btn-sm" href="https://github.com/mohammad-tahsin-hasan/Studio" target="_blank"
+        rel="noopener noreferrer">
+        GitHub
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="intro">
+      <div class="container">
+        <p class="intro-kicker">MTH Studio / soft_app</p>
+        <h1>Practical Android apps without ads, accounts, or clutter.</h1>
+        <p class="intro-lead">
+          MTH Studio is an independent Android software workshop by Mohammad Tahsin Hasan. Inside
+          <code>Studio</code>, we build focused tools you can install directly via APK: <strong>QStore</strong> for QR
+          codes, <strong>LocKMe</strong> for distraction-free focus, and <strong>GUser</strong> for safe phone sharing.
+        </p>
+
+        <div class="intro-actions">
+          <a class="btn btn-primary" href="#apps">Browse Apps</a>
+          <a class="btn btn-outline" href="https://github.com/mohammad-tahsin-hasan/Studio" target="_blank"
+            rel="noopener noreferrer">
+            github.com/mohammad-tahsin-hasan/Studio
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="directory">
+      <div class="container">
+        <p class="section-label">Projects in soft_app</p>
+
+        <div class="app-index">
+          <div class="app-row">
+            <img src="assets/icons/qstore.png" alt="QStore icon" class="app-icon-sm" width="48" height="48" />
+            <div>
+              <div class="app-row-title">
+                <h2><a href="#qstore">QStore</a></h2>
+                <span class="ver">v2.1</span>
+              </div>
+              <p class="app-row-desc">Scan, organize, generate, and optionally sync QR codes.</p>
+            </div>
+            <div class="app-row-meta">Android 7.0+</div>
+            <div class="app-row-actions">
+              <a class="btn btn-primary btn-sm"
+                href="https://drive.google.com/uc?export=download&id=1H027_poSJheaNbhSKi--9qvvq3GeuG7k" target="_blank"
+                rel="noopener noreferrer">Download APK</a>
+              <a class="btn btn-outline btn-sm" href="https://github.com/mohammad-tahsin-hasan/Studio/tree/main/QStore"
+                target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+
+          <div class="app-row">
+            <img src="assets/icons/lockme.svg" alt="LocKMe icon" class="app-icon-sm" width="48" height="48" />
+            <div>
+              <div class="app-row-title">
+                <h2><a href="#lockme">LocKMe</a></h2>
+                <span class="ver">v1.0.0</span>
+              </div>
+              <p class="app-row-desc">Offline-first focus timer and app blocker with Strict Mode.</p>
+            </div>
+            <div class="app-row-meta">100% Offline</div>
+            <div class="app-row-actions">
+              <a class="btn btn-primary btn-sm"
+                href="https://drive.google.com/drive/folders/1ocEZa8Vv28-8YAtNWAcnOTLL1uDW5It9?usp=drive_link"
+                target="_blank" rel="noopener noreferrer">Download APK</a>
+              <a class="btn btn-outline btn-sm" href="https://github.com/mohammad-tahsin-hasan/Studio/tree/main/LocKMe"
+                target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+
+          <div class="app-row">
+            <img src="assets/icons/guser.png" alt="GUser icon" class="app-icon-sm" width="48" height="48" />
+            <div>
+              <div class="app-row-title">
+                <h2><a href="#guser">GUser</a></h2>
+                <span class="ver">v1.0.0</span>
+              </div>
+              <p class="app-row-desc">Controlled Guest Mode for lending your phone safely.</p>
+            </div>
+            <div class="app-row-meta">Android 8.0+</div>
+            <div class="app-row-actions">
+              <a class="btn btn-primary btn-sm"
+                href="https://drive.google.com/drive/folders/1ira_YXVka49ggCduenDgm2ZLPBtxEjMc?usp=drive_link"
+                target="_blank" rel="noopener noreferrer">Download APK</a>
+              <a class="btn btn-outline btn-sm" href="https://github.com/mohammad-tahsin-hasan/Studio/tree/main/GUser"
+                target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="apps-detail">
+      <div class="container">
+        <!-- QStore -->
+        <article id="qstore" class="app-entry">
+          <div>
+            <div class="entry-head">
+              <img src="assets/icons/qstore.png" alt="QStore icon" class="app-icon-lg" width="68" height="68" />
+              <div>
+                <h3>QStore</h3>
+                <p class="entry-tagline">Scan • Store • Generate</p>
+              </div>
+            </div>
+
+            <p class="entry-summary">
+              QStore is a clean QR code manager for Android. It keeps Wi-Fi, contact, link, email, phone, location, and
+              text QR codes organized in one place—boosting screen brightness automatically when displaying a code and
+              offering one-tap actions.
+            </p>
+
+            <ul class="spec-list">
+              <li>v2.1</li>
+              <li>Android 7.0+ (API 24)</li>
+              <li>Kotlin &amp; Jetpack Compose</li>
+              <li>CameraX • ML Kit • ZXing</li>
+            </ul>
+
+            <div class="entry-actions">
+              <a class="btn btn-primary"
+                href="https://drive.google.com/uc?export=download&id=1H027_poSJheaNbhSKi--9qvvq3GeuG7k" target="_blank"
+                rel="noopener noreferrer">Download QStore APK</a>
+              <a class="btn btn-outline" href="https://github.com/mohammad-tahsin-hasan/Studio/tree/main/QStore"
+                target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+
+          <ul class="feature-list">
+            <li>
+              <strong>Smart QR Scanner</strong>
+              <span>Live camera scanning and Scan from Gallery with automatic category detection, title suggestions, and
+                reticle-only mode.</span>
+            </li>
+            <li>
+              <strong>Organized Store &amp; One-Tap Actions</strong>
+              <span>Filter across 7 categories, pin favorites, connect to Wi-Fi, save contacts, share as PNG, or save to
+                your gallery.</span>
+            </li>
+            <li>
+              <strong>Custom QR Generator</strong>
+              <span>Dedicated forms for each category with custom foreground and background QR colors.</span>
+            </li>
+            <li>
+              <strong>Guest Mode or Cloud Sync</strong>
+              <span>Keep everything local in Guest Mode with <code>.json</code> backup/restore, or sign in with Google
+                to sync via Firestore.</span>
+            </li>
+          </ul>
+        </article>
+
+        <!-- LocKMe -->
+        <article id="lockme" class="app-entry">
+          <div>
+            <div class="entry-head">
+              <img src="assets/icons/lockme.svg" alt="LocKMe icon" class="app-icon-lg" width="68" height="68" />
+              <div>
+                <h3>LocKMe</h3>
+                <p class="entry-tagline">Take control. Protect your time.</p>
+              </div>
+            </div>
+
+            <p class="entry-summary">
+              LocKMe is a 100% free, offline-first Android focus and app-blocking app. It locks distracting apps during
+              timed sessions without accounts, subscriptions, ads, analytics, or cloud sync.
+            </p>
+
+            <ul class="spec-list">
+              <li>v1.0.0</li>
+              <li>Zero Accounts / Telemetry</li>
+              <li>Accessibility Focus Shield</li>
+              <li>AES-256-GCM Backups</li>
+            </ul>
+
+            <div class="entry-actions">
+              <a class="btn btn-primary"
+                href="https://drive.google.com/drive/folders/1ocEZa8Vv28-8YAtNWAcnOTLL1uDW5It9?usp=drive_link"
+                target="_blank" rel="noopener noreferrer">Download LocKMe APK</a>
+              <a class="btn btn-outline" href="https://github.com/mohammad-tahsin-hasan/Studio/tree/main/LocKMe"
+                target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+
+          <ul class="feature-list">
+            <li>
+              <strong>Strict Mode &amp; Suitcases</strong>
+              <span>Single-screen timer (1m–12h) with Home Launcher protection, keeping only your selected Suitcase
+                apps and Emergency Dialer accessible.</span>
+            </li>
+            <li>
+              <strong>Parachute Reward System</strong>
+              <span>Earn 1 emergency exit Parachute per 8-hour focus day (capped at 3) when you genuinely need to end a
+                Strict Mode session early.</span>
+            </li>
+            <li>
+              <strong>Focus Tower &amp; Automatic Routines</strong>
+              <span>Schedule recurring focus blocks with conflict protection, track streaks on a 35-day heatmap, and
+                build a lit tower floor per 8h day.</span>
+            </li>
+            <li>
+              <strong>Offline Audio, Themes &amp; Encrypted Backups</strong>
+              <span>Built-in Rain, Ocean, White Noise, and City sounds with a timer, 11 theme modes, 11 accent colors,
+                and encrypted <code>.lockme</code> exports.</span>
+            </li>
+          </ul>
+        </article>
+
+        <!-- GUser -->
+        <article id="guser" class="app-entry">
+          <div>
+            <div class="entry-head">
+              <img src="assets/icons/guser.png" alt="GUser icon" class="app-icon-lg" width="68" height="68" />
+              <div>
+                <h3>GUser</h3>
+                <p class="entry-tagline">Lend your Android phone with peace of mind.</p>
+              </div>
+            </div>
+
+            <p class="entry-summary">
+              GUser lets you switch on a Guest Mode in seconds without replacing your normal Android launcher. Guests
+              can only open the apps and media you approve—everything else stays locked behind your Owner PIN or
+              fingerprint.
+            </p>
+
+            <ul class="spec-list">
+              <li>v1.0.0</li>
+              <li>Android 8.0+ (API 26)</li>
+              <li>PIN &amp; Biometric Lock</li>
+              <li>Optional Device Owner</li>
+            </ul>
+
+            <div class="entry-actions">
+              <a class="btn btn-primary"
+                href="https://drive.google.com/drive/folders/1ira_YXVka49ggCduenDgm2ZLPBtxEjMc?usp=drive_link"
+                target="_blank" rel="noopener noreferrer">Download GUser APK</a>
+              <a class="btn btn-outline" href="https://github.com/mohammad-tahsin-hasan/Studio/tree/main/GUser"
+                target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+
+          <ul class="feature-list">
+            <li>
+              <strong>Customizable Guest Modes</strong>
+              <span>Includes Gamer, Caller, and Photographer starter templates plus unlimited custom modes with custom
+                names, icons, and messages.</span>
+            </li>
+            <li>
+              <strong>Global Protected Apps</strong>
+              <span>Mark banking, messaging, or private apps as globally protected so they remain blocked across every
+                mode.</span>
+            </li>
+            <li>
+              <strong>Selected-Media Viewer</strong>
+              <span>Pick specific photos and videos with Android's Photo Picker so guests only view what you
+                shared.</span>
+            </li>
+            <li>
+              <strong>Security, Lockouts &amp; Device Owner</strong>
+              <span>Protected by Owner PIN/biometrics, lockout timers, a one-time recovery code, activity logs, and
+                optional ADB Device Owner mode.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="install" class="container studio-notes">
+      <div class="note-block">
+        <h3>About MTH Studio</h3>
+        <p>
+          Every app is written natively for Android with a focus on predictable behavior, local-first storage, and
+          transparent permissions.
+        </p>
+        <ul class="note-list">
+          <li><strong>No tracking or ads:</strong> LocKMe and GUser work completely offline; QStore works offline in
+            Guest Mode.</li>
+          <li><strong>Direct updates:</strong> LocKMe and GUser check their public release folders only when you tap
+            Check for Updates.</li>
+          <li><strong>Source repository:</strong> All projects live under
+            <a class="text-link" href="https://github.com/mohammad-tahsin-hasan/Studio" target="_blank"
+              rel="noopener noreferrer">github.com/mohammad-tahsin-hasan/Studio</a>.
+          </li>
+        </ul>
+      </div>
+
+      <div class="note-block">
+        <h3>Installing the APK</h3>
+        <p>
+          All three apps are distributed as signed <code>.apk</code> files.
+        </p>
+        <ol class="note-list">
+          <li>Download the <code>.apk</code> using the button for QStore, LocKMe, or GUser.</li>
+          <li>Open the file on your Android phone and allow <strong>Install from unknown sources</strong> if prompted.
+          </li>
+          <li><strong>Android 13–15 note:</strong> If Android flags Accessibility as a <em>Restricted setting</em>, open
+            <strong>Settings → Apps → [App] → ⋮ → Allow restricted settings</strong>.
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 MTH Studio — Mohammad Tahsin Hasan</div>
+      <div class="footer-links">
+        <a href="https://github.com/mohammad-tahsin-hasan/Studio" target="_blank" rel="noopener noreferrer">GitHub
+          Studio</a>
+        <a href="https://drive.google.com/uc?export=download&id=1H027_poSJheaNbhSKi--9qvvq3GeuG7k" target="_blank"
+          rel="noopener noreferrer">QStore APK</a>
+        <a href="https://drive.google.com/drive/folders/1ocEZa8Vv28-8YAtNWAcnOTLL1uDW5It9?usp=drive_link"
+          target="_blank" rel="noopener noreferrer">LocKMe APK</a>
+        <a href="https://drive.google.com/drive/folders/1ira_YXVka49ggCduenDgm2ZLPBtxEjMc?usp=drive_link"
+          target="_blank" rel="noopener noreferrer">GUser APK</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
